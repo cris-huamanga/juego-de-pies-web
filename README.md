@@ -1,2 +1,3 @@
-[index.html](https://github.com/user-attachments/files/36186072/index.html)
-[README.md](https://github.com/user-attachments/files/36186074/README.md)
+# Formación Juego de Pies
+
+Landing de venta (HTML estático, pensada para celular). Todo está en `index.html`.
